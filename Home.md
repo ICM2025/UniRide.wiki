@@ -38,6 +38,7 @@ Tomas Felipe Guerra:Mi nombre es Tomas Felipe Guerra de 21 años, y soy estudian
 
 Documentación del Proyecto
 
-- [Diagrama de casos de uso.pdf](https://github.com/user-attachments/files/19343384/Diagrama.de.casos.de.uso.pdf)
-- [Diagrama de clases.pdf](https://github.com/user-attachments/files/19343436/Diagrama.de.clases.pdf)
+- [Diagrama de casos de uso.pdf](https://github.com/ICM2025/UniRide/blob/main/docs/Diagrama%20de%20casos%20de%20uso%20UniRide.pdf)
+- [Diagrama de base de datos.pdf](https://github.com/ICM2025/UniRide/blob/main/docs/Diagrama%20de%20base%20de%20datos.pdf)
+- [Diagrama de arquitectura.pdf](https://github.com/ICM2025/UniRide/blob/main/docs/Diagrama%20de%20arquitectura.pdf)
 - [Mockups.pdf](https://github.com/user-attachments/files/19343466/Mockups.pdf)
